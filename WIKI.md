@@ -1,6 +1,6 @@
 # 🛸 Alien Duel — Official Wiki
 
-![Players](https://shields.io/badge/Players-2_Local_PvP-39ff88?style=for-the-badge) ![Platform](https://shields.io/badge/Platform-Web_Browser-00e5ff?style=for-the-badge) ![Inputs](https://shields.io/badge/Inputs-Keyboard_|_Touch_|_Gamepad-b86bff?style=for-the-badge) ![Skins](https://shields.io/badge/Skins-~32_Collectible-ffd166?style=for-the-badge)
+![Players](https://img.shields.io/badge/Players-2_Local_PvP-39ff88?style=for-the-badge) ![Platform](https://img.shields.io/badge/Platform-Web_Browser-00e5ff?style=for-the-badge) ![Inputs](https://img.shields.io/badge/Inputs-Keyboard_|_Touch_|_Gamepad-b86bff?style=for-the-badge) ![Skins](https://img.shields.io/badge/Skins-~32_Collectible-ffd166?style=for-the-badge)
 
 > **A fast-paced, two-player local PvP alien brawler playable directly in your browser.**  
 > Battle across 8 hazardous worlds, master 30+ unique skin abilities, and design custom arenas with pixel-exact hitboxes.  
