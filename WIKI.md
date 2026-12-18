@@ -1,102 +1,172 @@
-# 🛸 Alien Duel Wiki
+# 🛸 Alien Duel — Official Wiki
 
-> **A fast-paced 2-player local PvP alien brawler playable directly in your browser.**  
-> 🎮 **[Play Alien Duel Live](https://netlify.app)**
+![Players](https://shields.io)
+![Platform](https://shields.io)
+![Inputs](https://shields.io)
+![Skins](https://shields.io)
 
-## 🎮 Gameplay & Controls
+> **A fast-paced, two-player local PvP alien brawler playable directly in your browser.**  
+> Battle across 8 hazardous worlds, master 30+ unique skin abilities, and design custom arenas with pixel-exact hitboxes.  
+> 🎮 **[Launch Alien Duel](https://netlify.app)**
 
-Matches are played in a **First to 5 Kills** format. **8 ranged/special weapons** drop from the sky in parachute crates alongside default **melee**. Environmental deaths (lava, sharks, lasers, drawbridge) award the kill to the opposing player.
+---
 
-### ⚡ Movement Mechanics
+## 🎮 Core Gameplay & Combat
 
-| Mechanic | Description |
-| :--- | :--- |
-| **Acceleration** | Smooth, momentum-based horizontal movement. |
-| **Coyote Time** | Brief grace window to jump after walking off a ledge. |
-| **Jump Buffering** | Pressing jump right before landing triggers an immediate jump on impact. |
-| **Drop-Through Platforms** | Press Down (`S` or `↓`) to drop through one-way platforms. |
+**Alien Duel** pits two players against each other on a shared screen (or local device) in a **First to 5 Kills** deathmatch.
 
-### 🕹️ Controls
+### ⚔️ Match Rules & Scoring
+* **Win Condition:** The first player to reach **5 kills** wins the round.
+* **Crate Drops:** Parachute crates periodically descend from the sky containing **8 unique weapons**, supplementing your default **melee attack**.
+* **Environmental Kills:** Getting knocked into or falling into stage hazards—such as **lava, acid, sharks, lasers, or the castle drawbridge**—awards a kill point directly to your opponent.
+* **Starting a Match:** Both players must open the **`Lobby`** tab and press their primary **Attack** key (`E` and `/`) to ready up.
 
-| Action | Player 1 | Player 2 | Touch & Gamepad |
+### ⚡ Advanced Movement Mechanics
+Alien Duel uses responsive platformer physics built for high-speed duels:
+
+| Mechanic | How It Works | Competitive Tip |
+| :--- | :--- | :--- |
+| **Momentum Acceleration** | Horizontal movement builds speed smoothly rather than snapping instantly. | Maintain aerial momentum when crossing wide gaps like Space Station's void. |
+| **Coyote Time** | A brief grace window allows you to jump even after walking off a platform edge. | Use late ledge jumps to bait enemy attacks and counter from above. |
+| **Jump Buffering** | Pressing Jump slightly before touching the ground executes an immediate jump upon landing. | Buffer hops to stay unpredictable against ranged crate weapons. |
+| **Drop-Through Platforms** | Pressing Down (`S` or `↓`) drops your alien through one-way platforms. | Quickly escape high-ground pressure or dodge incoming banana boomerangs. |
+
+### 🕹️ Complete Controls Reference
+
+| Action | Player 1 (Keyboard) | Player 2 (Keyboard) | Mobile & Controller Support |
 | :--- | :---: | :---: | :--- |
-| **Move / Drop** | `W` `A` `S` `D` | `↑` `←` `↓` `→` | On-screen Touch Pads / Gamepad 1 & 2 |
-| **Attack / Grab** | `E` | `/` | Touch / Gamepad Face Buttons |
-| **Ability 1** | `Q` | `,` | Touch / Gamepad Triggers |
-| **Ability 2** | `Z` | `.` | Touch / Gamepad Triggers |
-| **Lobby Tab / Pause** | `Tab` / `Esc` (`P`) | `Tab` / `Esc` (`P`) | On-screen Buttons |
+| **Move Left / Right** | `A` / `D` | `←` / `→` | On-screen Virtual Touch Pads / Left Stick |
+| **Jump** | `W` | `↑` | Touch Jump Button / Gamepad Face Button |
+| **Drop Through Platform** | `S` | `↓` | Touch Down / Left Stick Down |
+| **Attack / Grab / Ready** | `E` | `/` | Touch Attack / Gamepad Primary Action |
+| **Signature Ability 1** | `Q` | `,` (Comma) | Touch Ability 1 / Gamepad Shoulder/Trigger |
+| **Signature Ability 2** | `Z` | `.` (Period) | Touch Ability 2 / Gamepad Shoulder/Trigger |
+| **Switch Lobby Tab** | `Tab` | `Tab` | Tap / Click Tab Header |
+| **Confirm / Continue** | `Enter` | `Enter` | Tap / Click Prompt |
+| **Pause Match** | `Esc` or `P` | `Esc` or `P` | On-screen Pause Icon |
 
-> **💡 How to Ready Up:** Both players must open the **Lobby** tab and press their Attack key (`E` and `/`) to start the match.
-
----
-
-## 🏠 Lobby, Economy & Cheats
-
-The lobby features a festive **Christmas theme** with falling snow and a Santa-alien sleigh across five tabs: **`Lobby`**, **`Shop`**, **`Locker`**, **`Settings`**, and **`Advent`**.
-
-* **💰 Coin Rewards:** `+10` per round • `+25` per kill • `+50` per win, multiplied by map difficulty (**`×1.25` to `×2.0`**).
-* **🛒 Daily Shop & Crates:** Daily rotation of **Rare-or-better** skins at fixed prices, plus **5 crate tiers** (**`0.1%`** chance for a Secret skin in any crate).
-* **🎄 Advent Calendar:** **24 doors** tied to real December dates. **Door 24** unlocks **Krampus Prime**.
-* **⚙️ Settings & Saves:** Toggle synthesized audio, export/import backup **Save Codes**, or wipe player data by typing `Player1` or `Player2`.
-
-### 🔓 Cheat Codes
-
-| Cheat Code | Password | Effect |
-| :--- | :--- | :--- |
-| `FREESECRET` | `bread` | Unlocks all Secret skins |
-| `ALLSKINS` | `cheese` | Unlocks every skin in the game |
-| `NEXTDAY` | *(None)* | Advances the Advent Calendar by 1 day |
+> **🎮 Controller & Mobile Note:** Alien Duel natively supports **dual gamepads (Pad 1 & Pad 2)** as well as **on-screen touch pads** when rotated to landscape mode on mobile devices.
 
 ---
 
-## 👽 Skins & Abilities
+## 🏠 Lobby, Economy & Progression
 
-Alien Duel features ~**32 skins** across **Common**, **Rare**, **Epic**, **Legendary**, and **Secret** tiers. Every skin grants a unique ability—**Rare** abilities are once per round, while all others recharge on cooldowns.
+The main hub features a **Christmas-themed lobby** complete with falling snow and a Santa-alien sleigh, organized into five tabs: **`Lobby`**, **`Shop`**, **`Locker`**, **`Settings`**, and **`Advent`**.
 
-### 🛡️ Elemental Immunities
+### 💰 Coin Economy & Payout Formula
+Every match awards coins based on participation, kills, victory, and the arena's star difficulty multiplier (**`×1.25` to `×2.0`**):
 
-| Element | Passive Immunity |
-| :--- | :--- |
-| **🧪 Acid Skins** | Completely immune to toxic acid pools. |
-| **🔥 Lava Skins** | Immune to lava and **heal** when hit by fireballs. |
-| **❄️ Ice Skins** | Zero sliding on slippery ice surfaces. |
-| **🌊 Ocean Skins** | Survive indefinitely in water hazards. |
+| Action / Bonus | Base Reward | On a `×1.25` Map | On a `×2.0` (★★★★★) Map |
+| :--- | :---: | :---: | :---: |
+| **Round Played** | `+10 Coins` | `12.5 Coins` | `20 Coins` |
+| **Per Kill** | `+25 Coins` | `31.25 Coins` | `50 Coins` |
+| **Match Win Bonus** | `+50 Coins` | `62.5 Coins` | `100 Coins` |
+| **Example 5-0 Sweep** | `185 Coins` | `~231 Coins` | **`370 Coins`** |
 
-### 🌟 Secret Skins
+### 🛒 The Shop & Loot Crates
+* **Daily Featured Rotation:** Showcases specific **Rare-or-better** skins at fixed coin prices so you can buy favorites directly without RNG.
+* **5 Crate Tiers:** Open crates across five tiers with escalating luck odds.
+* **Secret Drop Rate:** Every crate tier carries a **`0.1%` chance** to drop a **Secret** rarity skin.
 
-| Skin | Abilities | Special Mechanics |
-| :--- | :--- | :--- |
-| **⏳ Chronos** | **Time Stop** | Simultaneous activation triggers a fists-only **Domain Clash**—the first kill ends it with an instant respawn. |
-| **🤖 Doctor Doom** | **Telekinesis** & **Sentinel Summon** | Controls opponent positioning and summons an automated Sentinel ally. |
-| **👹 Krampus Prime** | **Naughty List** & **Coal Storm** | Unlocked via Door 24 of the Advent Calendar, crates, or cheat codes. |
+### 🎄 24-Day Advent Calendar
+* **Real-Time Unlocks:** Features **24 numbered doors** linked to real-world December dates, unlocking one reward per day.
+* **Grand Prize (Door 24):** Opening the final door permanently unlocks the Secret skin **Krampus Prime**.
 
----
+### ⚙️ Settings, Save Codes & Cheat Console
+In the **`Settings`** tab, players can manage audio, backups, and debug cheats:
+* **Audio Toggle:** Mute or unmute the game's custom **synthesized sound effects**.
+* **Save Code Backup System:** Copy your alphanumeric **Save Code** to back up unlocked skins, coins, and custom maps—or paste a code and click **Load** to restore progress across devices.
+* **Per-Player Data Reset:** Type `Player1` or `Player2` in the reset box to wipe an individual player's local progress.
 
-## 🗺️ Maps
+<details>
+<summary><strong>🔓 Cheat Codes & Passwords (Click to Expand)</strong></summary>
 
-Maps rotate via random shuffle or can be selected directly in the lobby's **Map-Select Menu**.
+<br>
 
-| Map | Status / Rating | Hazards & Mechanics |
+Enter these codes into the **Cheat Box** inside the **`Settings`** tab:
+
+| Cheat Code | Required Password | Effect |
 | :--- | :---: | :--- |
-| **🌋 Volcano** | Active | Classic molten arena with rising lava hazards. |
-| **🧊 Ice Moon** | Active | Low-friction icy terrain where non-Ice skins slide. |
-| **☣️ Toxic Swamp** | Active | Corrosive acid pools that punish mistimed jumps. |
-| **🚀 Space Station** *(Redesigned)* | Active | Central void gap, moving elevator, airlock wind gusts, and laser gates. |
-| **🌴 Unknown Jungle** | ★★★★★ | 5-star difficulty; aggressive monkeys rapidly hurl boomerang bananas. |
-| **🎅 Santa's Factory** | Active | Elves attack any player who stands still for **5 seconds**. |
-| **🏰 Outside the Castle** | Active | Working drawbridge with a guard announcing *"Opening!"* and *"Closing!"* via browser speech. |
-| **🦈 Deepsea** | *Planned* | Underwater arena with animated seaweed and a **1–10 shark swarm** attacking from the sides. |
+| `FREESECRET` | `bread` | Immediately unlocks all **Secret** skins |
+| `ALLSKINS` | `cheese` | Unlocks **every skin** across all rarities |
+| `NEXTDAY` | *(No password)* | Advances the **Advent Calendar** by 1 day |
+
+</details>
+---
+
+## 👽 Skins, Rarities & Special Abilities
+
+Alien Duel features approximately **32 collectible skins** divided across five rarity tiers: **Common**, **Rare**, **Epic**, **Legendary**, and **Secret**.
+
+### 🏷️ Rarity & Ability Rules
+
+| Rarity Tier | Ability Recharge Rule | Availability |
+| :--- | :--- | :--- |
+| **Common** | Standard Cooldown | Starting pool & basic crates |
+| **Rare** | **Once per round** (High impact) | Crates & Daily Featured Shop |
+| **Epic** | Standard Cooldown | Crates & Daily Featured Shop |
+| **Legendary** | Standard Cooldown | High-tier Crates & Daily Featured Shop |
+| **Secret** | Unique / Dual-Ability Mechanics | **`0.1%`** Crate Drop, Advent Door 24, or Cheats |
+
+### 🛡️ Elemental Skin Immunities
+Equipping elemental-themed skins grants passive environmental advantages on hazardous maps:
+
+| Skin Theme | Passive Immunity & Bonus Effect | Best Maps to Counter |
+| :--- | :--- | :--- |
+| **🧪 Acid Skins** | Completely immune to corrosive acid pools. | **Toxic Swamp** |
+| **🔥 Lava Skins** | Immune to molten lava **and heals when hit by fireballs**. | **Volcano** |
+| **❄️ Ice Skins** | Negates low-friction sliding on icy floors. | **Ice Moon** |
+| **🌊 Ocean Skins** | Survives indefinitely in deep water hazards. | **Deepsea** *(Upcoming)* |
+
+### 🌟 Secret Skins Showcase
+
+| Secret Skin | Signature Abilities | Deep-Dive Mechanics |
+| :--- | :--- | :--- |
+| **⏳ Chronos** | **Time Stop** | Freezes time to control the battlefield. **Domain Clash:** If both players activate Time Stop simultaneously, they are pulled into a **fists-only Domain Clash** where the first kill ends the clash and grants an instant respawn. |
+| **🤖 Doctor Doom** | **Telekinesis** & **Sentinel Summon** | Uses Telekinesis to forcibly reposition enemies into hazards and summons an automated **Sentinel** drone to pressure opponents. |
+| **👹 Krampus Prime** | **Naughty List** & **Coal Storm** | Holiday boss skin unlocked via **Advent Calendar Door 24** (or `0.1%` crate luck). Unleashes area-denial hazards with Naughty List and Coal Storm. |
+
+---
+
+## 🗺️ Arenas & Map Hazards
+
+Maps rotate via a **random shuffle** between rounds or can be picked manually in the lobby's **Map-Select Menu**. Higher star ratings award higher coin multipliers.
+
+| Map | Status | Star Rating | Arena Layout & Environmental Hazards |
+| :--- | :---: | :---: | :--- |
+| **🌋 Volcano** | Live | ★★★☆☆ | Classic volcanic battleground with lethal molten lava pools. |
+| **🧊 Ice Moon** | Live | ★★★☆☆ | Low-gravity, low-friction lunar surface that causes non-Ice skins to slide. |
+| **☣️ Toxic Swamp** | Live | ★★★☆☆ | Multi-tiered swamp platforms suspended above deadly green acid pools. |
+| **🚀 Space Station** *(Redesigned)* | Live | ★★★★☆ | High-tech station featuring a lethal **central void gap**, moving **elevator**, **airlock wind gusts**, and timed **laser gates**. |
+| **🌴 Unknown Jungle** | Live | **★★★★★** | **Maximum 5-Star Difficulty.** Packed with aggressive monkeys that rapidly hurl **boomerang bananas** across the arena. |
+| **🎅 Santa's Factory** | Live | ★★★★☆ | Festive workshop where background **elves will attack any player who stands still for 5 seconds**, forcing constant movement. |
+| **🏰 Outside the Castle** | Live | ★★★★☆ | Features a mechanical **drawbridge** and a castle guard that speaks *"Opening!"* and *"Closing!"* aloud using **browser speech synthesis**. |
+| **🦈 Deepsea** | *Planned* | ★★★★☆ | Upcoming underwater arena featuring animated swaying seaweed and a dynamic **shark swarm (1 to 10 sharks)** attacking from the screen edges. |
 
 ---
 
 ## 🛠️ Custom Map Creator
 
-Reached from the **Map-Select Menu**, allowing you to build, playtest, and save up to **7 custom maps**.
+Alien Duel includes a full-featured **Map Creator** accessible directly from the **Map-Select Menu** (via a dedicated loading screen).
 
-| Feature | Details |
+### 📂 Save Slots & Workspace
+* **7 Save Slots:** Store up to **7 custom maps** locally in your browser (included in your backup Save Code), or click the **`+` New Map** card to start on a clean white canvas with a default white floor.
+* **Flexible UI:** Features a **draggable, minimizable bottom panel** and a top-right control bar with **Quit**, **Play / Stop**, and **Options**.
+* **Instant Playtesting:** Click **Play** in the top-right corner at any time to test your level under live match physics and rules, then click **Stop** to resume editing.
+
+### 🧰 Editor Tools & Custom Painters
+
+| Tool / System | Capabilities |
 | :--- | :--- |
-| **🧱 Object Categories** | Build with **Blocks**, **Liquids**, **Danger**, **Templates**, **Enemies**, **Background**, and **Weapons**. |
-| **📐 Transform Handles** | Drag, resize, and rotate objects freely; minimize the draggable bottom toolbar anytime. |
-| **🎨 Custom Asset Painters** | Draw custom **backgrounds**, **weapons**, and **enemies** with pixel-exact hitboxes. |
-| **🤖 Custom Enemy AI** | Configure custom **Turrets**, **Walkers**, and **Hoppers** with custom projectile bullets. |
-| **▶️ Live Playtesting** | Use the top-right **Play / Stop** menu to test your map under real match rules. |
+| **7 Category Sidebar** | Build arenas using **Blocks**, **Liquids**, **Danger**, **Templates**, **Enemies**, **Background**, and **Weapons**. |
+| **Object Transform Handles** | Select any placed asset to **drag, resize, and rotate** it freely with precision handles. |
+| **Background Painter** | Paint custom backdrops directly inside the editor to give your arena a unique theme. |
+| **Custom Weapon Painter** | Design custom weapon sprites and projectiles from scratch. |
+| **Custom Enemy Painter & AI** | Draw custom enemy sprites with **pixel-exact hitboxes** and assign them AI behaviors—including **Turrets**, **Walkers**, and **Hoppers**—complete with custom bullets. |
+
+---
+
+## ⚙️ Under the Hood (Technical Features)
+* **Synthesized Audio & Speech:** Uses Web Audio synthesis for retro arcade sound effects alongside native **Browser Speech Synthesis** for dynamic voice lines (such as the Castle Guard).
+* **Crash-Recovery Loop:** Built-in stability safeguards automatically recover the game loop if a frame or state error occurs mid-match.
+* **Zero-Install Web App:** Runs entirely client-side with local storage persistence and portable text-based save codes.
