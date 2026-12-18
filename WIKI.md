@@ -4,7 +4,7 @@
 
 > **A fast-paced, two-player local PvP alien brawler playable directly in your browser.**  
 > Battle across 8 hazardous worlds, master 30+ unique skin abilities, and design custom arenas with pixel-exact hitboxes.  
-> 🎮 **[Launch Alien Duel](https://netlify.app)**
+> 🎮 **[Launch Alien Duel](https://alienduel.netlify.app)**
 
 ---
 
