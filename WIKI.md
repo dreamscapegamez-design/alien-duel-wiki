@@ -1,9 +1,6 @@
 # 🛸 Alien Duel — Official Wiki
 
-![Players](https://shields.io)
-![Platform](https://shields.io)
-![Inputs](https://shields.io)
-![Skins](https://shields.io)
+![Players](https://shields.io) ![Platform](https://shields.io) ![Inputs](https://shields.io) ![Skins](https://shields.io)
 
 > **A fast-paced, two-player local PvP alien brawler playable directly in your browser.**  
 > Battle across 8 hazardous worlds, master 30+ unique skin abilities, and design custom arenas with pixel-exact hitboxes.  
