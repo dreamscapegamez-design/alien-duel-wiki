@@ -1,10 +1,7 @@
 # 🛸 Alien Duel — Official Wiki
 
 <p>
-  <img src="https://img.shields.io/badge/Players-2_Local_PvP-39ff88?style=for-the-badge" alt="Players">
-  <img src="https://img.shields.io/badge/Platform-Web_Browser-00e5ff?style=for-the-badge" alt="Platform">
-  <img src="https://img.shields.io/badge/Inputs-Keyboard_|_Touch_|_Gamepad-b86bff?style=for-the-badge" alt="Inputs">
-  <img src="https://img.shields.io/badge/Skins-~32_Collectible-ffd166?style=for-the-badge" alt="Skins">
+  <img src="https://img.shields.io/badge/Players-2_Local_PvP-39ff88?style=for-the-badge" alt="Players"> <img src="https://img.shields.io/badge/Platform-Web_Browser-00e5ff?style=for-the-badge" alt="Platform"> <img src="https://img.shields.io/badge/Inputs-Keyboard_|_Touch_|_Gamepad-b86bff?style=for-the-badge" alt="Inputs"> <img src="https://img.shields.io/badge/Skins-~32_Collectible-ffd166?style=for-the-badge" alt="Skins">
 </p>
 
 <blockquote>
