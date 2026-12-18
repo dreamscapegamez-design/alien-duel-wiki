@@ -1,16 +1,19 @@
 # 🛸 Alien Duel — Official Wiki
 
-<p>
-  <img src="https://img.shields.io/badge/Players-2_Local_PvP-39ff88?style=for-the-badge" alt="Players"> <img src="https://img.shields.io/badge/Platform-Web_Browser-00e5ff?style=for-the-badge" alt="Platform"> <img src="https://img.shields.io/badge/Inputs-Keyboard_|_Touch_|_Gamepad-b86bff?style=for-the-badge" alt="Inputs"> <img src="https://img.shields.io/badge/Skins-~32_Collectible-ffd166?style=for-the-badge" alt="Skins">
+<p style="display:flex;flex-wrap:wrap;gap:8px;">
+  <img src="https://img.shields.io/badge/Players-2_Local_PvP-39ff88?style=for-the-badge" alt="Players">
+  <img src="https://img.shields.io/badge/Platform-Web_Browser-00e5ff?style=for-the-badge" alt="Platform"> 
+  <img src="https://img.shields.io/badge/Inputs-Keyboard_|_Touch_|_Gamepad-b86bff?style=for-the-badge" alt="Inputs"> 
+  <img src="https://img.shields.io/badge/Skins-~32_Collectible-ffd166?style=for-the-badge" alt="Skins">
 </p>
 
 <blockquote>
   <strong>A fast-paced, two-player local PvP alien brawler playable directly in your browser.</strong><br>
   Battle across 8 hazardous worlds, master 30+ unique skin abilities, and design custom arenas with pixel-exact hitboxes.<br>
-  🎮 <a href="https://alienduel.netlify.app"><strong>Launch Alien Duel</strong></a>
+ 🎮 <a href="https://alienduel.netlify.app" style="color:#00e5ff;text-decoration:none;"><strong>Launch Alien Duel</strong></a>
 </blockquote>
 
----
+<hr>
 
 ## 🎮 Core Gameplay & Combat
 
