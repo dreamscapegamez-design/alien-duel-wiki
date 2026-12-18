@@ -89,6 +89,7 @@ Enter these codes into the **Cheat Box** inside the **`Settings`** tab:
 | `NEXTDAY` | *(No password)* | Advances the **Advent Calendar** by 1 day |
 
 </details>
+
 ---
 
 ## 👽 Skins, Rarities & Special Abilities
