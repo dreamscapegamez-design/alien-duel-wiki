@@ -2,23 +2,98 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Alien Duel Wiki</title>
+  <title>🛸 Alien Duel Wiki</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="https://jsdelivr.net">
+  <style>
+    :root { --bg: #0d1117; --sidebar: #161b22; --text: #c9d1d9; --accent: #58a6ff; --border: #30363d; --code: #1f2428; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; background: var(--bg); color: var(--text); display: flex; min-height: 100vh; line-height: 1.6; }
+    nav { width: 260px; background: var(--sidebar); border-right: 1px solid var(--border); padding: 20px; position: fixed; height: 100vh; overflow-y: auto; box-sizing: border-box; }
+    nav h2 { font-size: 1.2rem; margin-top: 0; color: #fff; }
+    nav input { width: 100%; padding: 8px; margin-bottom: 15px; background: var(--bg); border: 1px solid var(--border); color: #fff; border-radius: 6px; box-sizing: border-box; }
+    nav ul { list-style: none; padding: 0; margin: 0; }
+    nav li { margin: 8px 0; }
+    nav a { color: var(--text); text-decoration: none; font-size: 0.95rem; }
+    nav a:hover { color: var(--accent); }
+    main { margin-left: 260px; padding: 40px 60px; max-width: 850px; width: 100%; box-sizing: border-box; }
+    h1, h2 { border-bottom: 1px solid var(--border); padding-bottom: 8px; color: #fff; }
+    h1 { font-size: 2.2rem; }
+    h2 { margin-top: 2rem; }
+    code { background: var(--code); padding: 2px 6px; border-radius: 4px; font-family: monospace; color: #79c0ff; }
+    blockquote { border-left: 4px solid var(--accent); margin: 16px 0; padding: 8px 16px; background: var(--sidebar); color: #8b949e; }
+    table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+    th, td { border: 1px solid var(--border); padding: 10px 12px; text-align: left; }
+    th { background: var(--sidebar); color: #fff; }
+    tr:nth-child(even) { background: rgba(255,255,255,0.02); }
+    @media (max-width: 768px) { body { flex-direction: column; } nav { position: relative; width: 100%; height: auto; } main { margin-left: 0; padding: 20px; } }
+  </style>
 </head>
 <body>
-  <div id="app">Loading Alien Duel Wiki...</div>
+  <nav>
+    <h2>🛸 Alien Duel Wiki</h2>
+    <input type="text" id="search" placeholder="Search wiki..." onkeyup="filterWiki()">
+    <ul id="toc"></ul>
+  </nav>
+  <main id="content">Loading WIKI.md...</main>
 
   <script>
-    window.$docsify = {
-      name: '🛸 Alien Duel Wiki',
-      homepage: 'WIKI.md',
-      auto2top: true,
-      subMaxLevel: 2,
-      search: 'auto'
+    async function loadWiki() {
+      try {
+        const res = await fetch('WIKI.md');
+        if (!res.ok) throw new Error('Could not find WIKI.md (check uppercase/lowercase filename)');
+        const md = await res.text();
+        document.getElementById('content').innerHTML = parseMarkdown(md);
+        buildTOC();
+      } catch (err) {
+        document.getElementById('content').innerHTML = `<h2>Error</h2><p>${err.message}</p>`;
+      }
     }
+
+    function parseMarkdown(md) {
+      let html = md
+        .replace(/^### (.*$)/gim, '<h3>$1</h3>')
+        .replace(/^## (.*$)/gim, '<h2 id="$1">$1</h2>')
+        .replace(/^# (.*$)/gim, '<h1>$1</h1>')
+        .replace(/^> (.*$)/gim, '<blockquote>$1</blockquote>')
+        .replace(/\*\*(.*?)\*\*/gim, '<strong>$1</strong>')
+        .replace(/\*(.*?)\*/gim, '<em>$1</em>')
+        .replace(/`(.*?)`/gim, '<code>$1</code>');
+
+      // Parse tables
+      html = html.replace(/((?:\|.*\|\r?\n)+)/g, (match) => {
+        const rows = match.trim().split('\n').filter(r => !r.includes('---'));
+        const tableRows = rows.map((row, i) => {
+          const cells = row.split('|').filter((_, idx, arr) => idx > 0 && idx < arr.length - 1);
+          const tag = i === 0 ? 'th' : 'td';
+          return `<tr>${cells.map(c => `<${tag}>${c.trim()}</${tag}>`).join('')}</tr>`;
+        }).join('');
+        return `<table>${tableRows}</table>`;
+      });
+
+      // Parse lists & paragraphs
+      html = html.replace(/^\* (.*$)/gim, '<li>$1</li>')
+                 .replace(/^\d+\. (.*$)/gim, '<li>$1</li>')
+                 .replace(/(<li>.*<\/li>\n?)+/g, '<ul>$&</ul>')
+                 .replace(/^(?!<[h|u|t|b|l])(.*$)/gim, (m) => m.trim() ? `<p>${m}</p>` : '');
+      return html;
+    }
+
+    function buildTOC() {
+      const toc = document.getElementById('toc');
+      document.querySelectorAll('main h2').forEach(h2 => {
+        const id = h2.textContent.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+        h2.id = id;
+        toc.innerHTML += `<li><a href="#${id}">${h2.textContent}</a></li>`;
+      });
+    }
+
+    function filterWiki() {
+      const q = document.getElementById('search').value.toLowerCase();
+      document.querySelectorAll('main p, main li, main tr').forEach(el => {
+        el.style.display = el.textContent.toLowerCase().includes(q) ? '' : 'none';
+      });
+    }
+
+    loadWiki();
   </script>
-  <script src="https://jsdelivr.net"></script>
-  <script src="https://jsdelivr.net"></script>
 </body>
 </html>
